@@ -1,0 +1,11 @@
+title: web-research-agent
+description: Searches the web for a topic and synthesizes a structured research report
+author: https://github.com/mrhaider90/700-AI-Agents-usage-for-coding.git26
+language: python
+framework: langgraph
+tags: [research, web-search, rag, langgraph]
+industry: general
+difficulty: intermediate
+llm: gpt-4o-mini
+entrypoint: agent.py
+requirements: requirements.txt

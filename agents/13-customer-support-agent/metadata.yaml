@@ -1,0 +1,11 @@
+title: customer-support-agent
+description: RAG-powered customer support agent with escalation routing using LangGraph
+author: https://github.com/mrhaider90/700-AI-Agents-usage-for-coding.git26
+language: python
+framework: langgraph
+tags: [customer-support, rag, langgraph, faiss, escalation]
+industry: customer-service
+difficulty: advanced
+llm: gpt-4o-mini
+entrypoint: agent.py
+requirements: requirements.txt

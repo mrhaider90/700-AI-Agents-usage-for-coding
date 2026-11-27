@@ -1,0 +1,11 @@
+title: job-application-agent
+description: Generates cover letter, interview prep, and salary range from job description + candidate profile
+author: https://github.com/mrhaider90/700-AI-Agents-usage-for-coding.git26
+language: python
+framework: crewai
+tags: [hr, job-search, cover-letter, interview-prep, recruitment]
+industry: human-resources
+difficulty: intermediate
+llm: gpt-4o-mini
+entrypoint: agent.py
+requirements: requirements.txt
